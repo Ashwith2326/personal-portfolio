@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ashwith Keerthi's portfolio: web development, Python full stack development and AI & ML interests.">
+  <title>Ashwith Keerthi — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Ashwith Keerthi home">AK<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu">
+        <span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a class="active" href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#build">What I Build</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="kicker">Hello, I'm Ashwith Keerthi</p>
+          <h1>Web Developer <span class="headline-divider" aria-hidden="true">|</span> Python Full Stack Developer <span class="headline-divider" aria-hidden="true">|</span> AI &amp; ML Student</h1>
+          <p class="hero-intro">I build responsive web interfaces, develop backend applications using Python and Django, and explore machine learning to create practical technology solutions.</p>
+          <ul class="hero-roles" aria-label="Development roles and interests">
+            <li>Web Developer</li>
+            <li>Frontend Developer</li>
+            <li>Python Full Stack Developer</li>
+            <li>AI &amp; ML Student</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore My Work</a>
+            <a class="button button-secondary" href="resume/resume.pdf" download>Download Résumé</a>
+            <a class="text-link" href="https://github.com/Ashwith2326" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="hero-portrait reveal">
+          <div class="portrait-frame">
+            <img src="images/profile/profile.jpg" alt="Portrait of Ashwith Keerthi" width="900" height="1200">
+          </div>
+          <p class="portrait-note">Based in Hyderabad, India</p>
+        </div>
+      </div>
+      <a class="scroll-indicator" href="#about" aria-label="Scroll to About section"><span></span>Scroll</a>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container">
+        <header class="section-intro reveal">
+          <p class="kicker">01 / About</p>
+          <h2>A little about me.</h2>
+        </header>
+        <div class="about-grid">
+          <p class="about-lead reveal">I’m a B.Tech CSE (AI &amp; ML) student exploring web development, frontend development and Python full-stack development. I’m especially interested in backend engineering and machine learning, and enjoy turning what I learn into practical projects.</p>
+          <dl class="profile-panel reveal">
+            <div><dt>Degree</dt><dd>B.Tech CSE – AI &amp; ML</dd></div>
+            <div><dt>Institution</dt><dd>Nalla Malla Reddy Engineering College</dd></div>
+            <div><dt>Graduation</dt><dd>2028</dd></div>
+            <div><dt>Location</dt><dd>Hyderabad, India</dd></div>
+            <div><dt>Main interests</dt><dd>Web development, frontend, Python full stack, backend engineering and machine learning</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <header class="section-intro reveal">
+          <p class="kicker">02 / Skills</p>
+          <h2>Skills I’m developing.</h2>
+        </header>
+        <div class="skills-grid">
+          <article class="skill-group reveal"><h3>Frontend Development</h3><ul><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>React</li><li>Responsive Web Design</li></ul></article>
+          <article class="skill-group reveal"><h3>Python Full Stack and Backend Development</h3><ul><li>Python</li><li>Django</li><li>Backend Development</li><li>CRUD Operations</li></ul></article>
+          <article class="skill-group reveal"><h3>Programming and Problem Solving</h3><ul><li>Java</li><li>Python</li><li>SQL</li><li>Object-Oriented Programming</li><li>Data Structures and Algorithms</li></ul></article>
+          <article class="skill-group reveal"><h3>AI and Machine Learning</h3><ul><li>NumPy</li><li>Pandas</li><li>Scikit-learn</li><li>Machine Learning Fundamentals</li></ul></article>
+          <article class="skill-group reveal"><h3>Database and Tools</h3><ul><li>MySQL</li><li>SQLite</li><li>Git</li><li>GitHub</li><li>VS Code</li><li>Jupyter Notebook</li></ul></article>
+        </div>
+
+        <div class="tech-section reveal">
+          <h3 class="tech-heading">Languages I build with.</h3>
+          <div class="technology-grid language-grid">
+            <button class="technology-item tech-python" type="button" data-description="Used for backend development, data analysis and machine learning." aria-label="Python: backend, data analysis and machine learning">
+              <span class="technology-logo" aria-hidden="true"><img src="images/technologies/python.svg" alt="" loading="lazy" decoding="async"></span><strong>Python</strong><small>Backend, data &amp; ML</small>
+            </button>
+            <button class="technology-item tech-java" type="button" data-description="Used for programming fundamentals, object-oriented programming and DSA practice." aria-label="Java: fundamentals and object-oriented programming">
+              <span class="technology-logo" aria-hidden="true"><img src="images/technologies/java.svg" alt="" loading="lazy" decoding="async"></span><strong>Java</strong><small>OOP &amp; fundamentals</small>
+            </button>
+            <button class="technology-item tech-sql" type="button" data-description="Used for database queries, data retrieval and management." aria-label="SQL: database queries and management">
+              <span class="technology-logo" aria-hidden="true"><img src="images/technologies/sql.svg" alt="" loading="lazy" decoding="async"></span><strong>SQL</strong><small>Queries &amp; data</small>
+            </button>
+            <button class="technology-item tech-javascript" type="button" data-description="Used for interactive frontend functionality." aria-label="JavaScript: interactive frontend functionality">
+              <span class="technology-logo" aria-hidden="true"><img src="images/technologies/javascript.svg" alt="" loading="lazy" decoding="async"></span><strong>JavaScript</strong><small>Interactive frontend</small>
+            </button>
+          </div>
+          <p class="technology-description" aria-live="polite">Select or hover over a technology to see how it is used.</p>
+        </div>
+
+        <div class="tech-section reveal">
+          <h3 class="tech-heading">Frameworks &amp; Tools.</h3>
+          <div class="technology-grid">
+            <button class="technology-item brand-django" type="button" data-description="Django: Python web applications and backend workflows." aria-label="Django"><span class="technology-logo"><img src="images/technologies/django.svg" alt="" loading="lazy" decoding="async"></span><strong>Django</strong></button>
+            <button class="technology-item brand-react" type="button" data-description="React: component-based task management interfaces." aria-label="React"><span class="technology-logo"><img src="images/technologies/react.svg" alt="" loading="lazy" decoding="async"></span><strong>React</strong></button>
+            <button class="technology-item brand-html" type="button" data-description="HTML5: semantic structure for web applications." aria-label="HTML5"><span class="technology-logo"><img src="images/technologies/html5.svg" alt="" loading="lazy" decoding="async"></span><strong>HTML5</strong></button>
+            <button class="technology-item brand-css" type="button" data-description="CSS3: responsive layouts and visual styling." aria-label="CSS3"><span class="technology-logo"><img src="images/technologies/css3.svg" alt="" loading="lazy" decoding="async"></span><strong>CSS3</strong></button>
+            <button class="technology-item brand-numpy" type="button" data-description="NumPy: numerical arrays and mathematical operations." aria-label="NumPy"><span class="technology-logo"><img src="images/technologies/numpy.svg" alt="" loading="lazy" decoding="async"></span><strong>NumPy</strong></button>
+            <button class="technology-item brand-pandas" type="button" data-description="Pandas: structured data analysis and manipulation." aria-label="Pandas"><span class="technology-logo"><img src="images/technologies/pandas.svg" alt="" loading="lazy" decoding="async"></span><strong>Pandas</strong></button>
+            <button class="technology-item brand-sklearn" type="button" data-description="Scikit-learn: machine learning tools and model workflows." aria-label="Scikit-learn"><span class="technology-logo"><img src="images/technologies/scikit-learn.svg" alt="" loading="lazy" decoding="async"></span><strong>Scikit-learn</strong></button>
+            <button class="technology-item brand-mysql" type="button" data-description="MySQL: relational database storage and queries." aria-label="MySQL"><span class="technology-logo"><img src="images/technologies/mysql.svg" alt="" loading="lazy" decoding="async"></span><strong>MySQL</strong></button>
+            <button class="technology-item brand-sqlite" type="button" data-description="SQLite: lightweight relational database storage." aria-label="SQLite"><span class="technology-logo"><img src="images/technologies/sqlite.svg" alt="" loading="lazy" decoding="async"></span><strong>SQLite</strong></button>
+            <button class="technology-item brand-git" type="button" data-description="Git: source control and version history." aria-label="Git"><span class="technology-logo"><img src="images/technologies/git.svg" alt="" loading="lazy" decoding="async"></span><strong>Git</strong></button>
+            <button class="technology-item brand-github" type="button" data-description="GitHub: repository hosting and project collaboration." aria-label="GitHub"><span class="technology-logo"><img src="images/technologies/github.svg" alt="" loading="lazy" decoding="async"></span><strong>GitHub</strong></button>
+            <button class="technology-item brand-vscode" type="button" data-description="VS Code: source editing and development workflow." aria-label="VS Code"><span class="technology-logo"><img src="images/technologies/vscode.svg" alt="" loading="lazy" decoding="async"></span><strong>VS Code</strong></button>
+            <button class="technology-item brand-jupyter" type="button" data-description="Jupyter Notebook: interactive coding and data exploration." aria-label="Jupyter Notebook"><span class="technology-logo"><img src="images/technologies/jupyter.svg" alt="" loading="lazy" decoding="async"></span><strong>Jupyter</strong></button>
+          </div>
+          <p class="technology-description" aria-live="polite">Select or hover over a technology to see how it is used.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section build-section" id="build">
+      <div class="container">
+        <header class="section-intro reveal">
+          <p class="kicker">03 / Direction</p>
+          <h2>What I Build</h2>
+        </header>
+        <div class="build-grid">
+          <article class="build-card reveal">
+            <div class="build-art web-build-art" role="img" aria-label="Illustration of a responsive website inside a browser window">
+              <div class="build-browser" aria-hidden="true">
+                <div class="build-browser-bar"><span></span><span></span><span></span><b>studio.page</b></div>
+                <div class="build-web-layout">
+                  <div class="build-web-nav"><i></i><i></i><i></i></div>
+                  <div class="build-web-content"><small>LAYOUT / 01</small><b>Ideas made<br>useful.</b><span></span></div>
+                  <div class="build-web-side"><i></i><i></i><i></i></div>
+                </div>
+              </div>
+              <span class="build-art-index">01</span>
+            </div>
+            <div class="build-card-copy">
+              <h3>Web Development</h3>
+              <p>I’m interested in building responsive websites with thoughtful structure, clear visual hierarchy and layouts that adapt across screens.</p>
+              <ul class="build-tech-list" aria-label="Web development technologies">
+                <li><img src="images/technologies/html5.svg" alt="" loading="lazy" decoding="async"><span>HTML5</span></li>
+                <li><img src="images/technologies/css3.svg" alt="" loading="lazy" decoding="async"><span>CSS3</span></li>
+              </ul>
+              <a class="build-card-link" href="#skills">Explore related skills <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="build-card reveal">
+            <div class="build-art frontend-build-art" role="img" aria-label="Illustration of a responsive interface with interactive component cards">
+              <div class="frontend-window" aria-hidden="true">
+                <div class="frontend-window-bar"><b>Interface / components</b><span>↗</span></div>
+                <div class="frontend-layout">
+                  <div class="frontend-nav"><i></i><i></i><i></i></div>
+                  <div class="frontend-main"><span class="component-chip">BUTTON</span><b>Make it<br>interactive.</b><div class="component-button">Explore <span>↗</span></div></div>
+                  <div class="frontend-device"><span></span><i></i><i></i><b></b></div>
+                </div>
+              </div>
+              <span class="build-art-index">02</span>
+            </div>
+            <div class="build-card-copy">
+              <h3>Frontend Development</h3>
+              <p>I’m exploring component-based interfaces, interactive states and accessible responsive layouts with React and JavaScript.</p>
+              <ul class="build-tech-list" aria-label="Frontend development technologies">
+                <li><img src="images/technologies/react.svg" alt="" loading="lazy" decoding="async"><span>React</span></li>
+                <li><img src="images/technologies/javascript.svg" alt="" loading="lazy" decoding="async"><span>JavaScript</span></li>
+              </ul>
+              <a class="build-card-link" href="#skills">Explore related skills <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="build-card reveal">
+            <div class="build-art backend-build-art" role="img" aria-label="Illustration of a browser request flowing through a Django application to a database">
+              <div class="backend-flow" aria-hidden="true">
+                <div class="backend-node backend-client"><span class="node-symbol">&lt;/&gt;</span><b>Browser</b></div>
+                <span class="backend-connector">→</span>
+                <div class="backend-node backend-server"><img src="images/technologies/django.svg" alt="" loading="lazy" decoding="async"><b>Django app</b></div>
+                <span class="backend-connector">→</span>
+                <div class="backend-node backend-database"><span class="database-cylinder"><i></i><i></i></span><b>Database</b></div>
+                <span class="backend-caption">Request <span>·</span> application logic <span>·</span> data</span>
+              </div>
+              <span class="build-art-index">03</span>
+            </div>
+            <div class="build-card-copy">
+              <h3>Python Full Stack Development</h3>
+              <p>I’m growing my Python and Django skills through full-stack projects, backend workflows, CRUD operations and relational data.</p>
+              <ul class="build-tech-list" aria-label="Python full stack technologies">
+                <li><img src="images/technologies/python.svg" alt="" loading="lazy" decoding="async"><span>Python</span></li>
+                <li><img src="images/technologies/django.svg" alt="" loading="lazy" decoding="async"><span>Django</span></li>
+                <li><img src="images/technologies/sqlite.svg" alt="" loading="lazy" decoding="async"><span>SQLite</span></li>
+              </ul>
+              <a class="build-card-link" href="#skills">Explore related skills <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <header class="section-intro reveal">
+          <p class="kicker">04 / Work</p>
+          <h2>Selected projects.</h2>
+        </header>
+        <div class="projects-list">
+          <article class="project-row reveal" data-project="skill-gap">
+            <div class="project-image mockup skill-gap-preview" role="img" aria-label="Conceptual skill analysis dashboard showing a student profile, role requirements, matched skills and skill gaps">
+              <span class="mockup-label">Concept artwork · skill comparison</span>
+              <div class="analytics-window" aria-hidden="true">
+                <div class="analytics-header"><b>Skill Gap Analysis</b><span>Student profile</span></div>
+                <div class="analytics-body">
+                  <div class="analytics-sidebar"><span class="avatar-mark">AK</span><b>Current skills</b><i></i><i></i><i></i></div>
+                  <div class="comparison-panel">
+                    <div class="role-match"><span>Selected job role</span><b>Required skills</b></div>
+                    <div class="skill-bars"><div><span>Python</span><i><b></b></i></div><div><span>Django</span><i><b></b></i></div><div><span>SQL</span><i><b></b></i></div></div>
+                    <div class="gap-tags"><span>Matched skills</span><span>Skills to develop</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-copy">
+              <p class="project-number">01</p>
+              <h3>Placement-Oriented Skill Gap Analyzer</h3>
+              <p>A Django-based application that compares students' existing skills with the skills required by selected companies and job roles. It identifies missing skills and recommends learning paths for placement readiness.</p>
+              <ul class="tag-list"><li>Python</li><li>Django</li><li>SQLite</li><li>HTML</li><li>CSS</li></ul>
+              <div class="project-links">
+                <button class="details-button" type="button" data-project="skill-gap">View Details</button>
+                <a href="https://github.com/Ashwith2326/skill-gap-analysiser" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-row project-row-reverse reveal" data-project="fooddude">
+            <div class="project-image mockup fooddude-preview" role="img" aria-label="Conceptual FoodDude ordering interface with menu cards and an order summary; not a product screenshot">
+              <span class="mockup-label">Concept artwork · menu &amp; cart</span>
+              <div class="food-browser" aria-hidden="true">
+                <div class="browser-bar"><i></i><i></i><i></i><b>FoodDude</b></div>
+                <div class="food-layout">
+                  <div class="food-menu"><b>Today's menu</b><article><i class="food-art food-art-pasta"><svg viewBox="0 0 120 90" aria-hidden="true" focusable="false"><ellipse cx="60" cy="49" rx="48" ry="33" fill="#fffdf7"/><ellipse cx="60" cy="49" rx="36" ry="23" fill="#e8d8b8"/><path d="M36 49c5-18 17 16 24-1s17 14 24-1M38 57c7-15 14 11 22-2s15 12 22-1" fill="none" stroke="#c78236" stroke-linecap="round" stroke-width="5"/><circle cx="49" cy="38" r="4" fill="#b96e52"/><circle cx="72" cy="61" r="4" fill="#b96e52"/><path d="M63 35c8-8 12-4 9 2-4 6-7 5-9-2zm-20 23c7-8 11-4 8 2-4 6-7 5-8-2z" fill="#71845e"/></svg></i><span><b>Pasta</b><small>₹180</small></span></article><article><i class="food-art food-art-bowl"><svg viewBox="0 0 120 90" aria-hidden="true" focusable="false"><ellipse cx="60" cy="47" rx="47" ry="31" fill="#fffdf7"/><ellipse cx="60" cy="47" rx="36" ry="22" fill="#75855e"/><path d="M35 54c7-20 14-14 17-3s13 11 15-3 13-13 18 2" fill="none" stroke="#b5c38b" stroke-linecap="round" stroke-width="7"/><circle cx="47" cy="39" r="6" fill="#bd6d50"/><circle cx="72" cy="56" r="5" fill="#e4b85e"/><circle cx="79" cy="39" r="5" fill="#b96e52"/><path d="M58 34c8-8 12-4 9 2-4 6-7 5-9-2z" fill="#d5ddad"/></svg></i><span><b>Garden bowl</b><small>₹220</small></span></article></div>
+                  <div class="food-order-summary"><b>Order summary</b><span>2 items</span><strong>₹400</strong><span class="food-checkout">Checkout</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-copy">
+              <p class="project-number">02</p>
+              <h3>FoodDude</h3>
+              <p>A Django-based food ordering application with food-ordering workflows, order history and order tracking pages.</p>
+              <ul class="tag-list"><li>Python</li><li>Django</li><li>HTML</li><li>CSS</li><li>Database</li></ul>
+              <div class="project-links">
+                <button class="details-button" type="button" data-project="fooddude">View Details</button>
+                <a href="https://github.com/Ashwith2326/fooddude" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a href="https://fooddude-smoky.vercel.app" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-row reveal" data-project="todo">
+            <div class="project-image mockup todo-preview" role="img" aria-label="Conceptual Django task dashboard showing search, pending tasks and a completed task">
+              <span class="mockup-label">Concept artwork · task dashboard</span>
+              <div class="todo-board"><div class="todo-toolbar"><b>My Tasks</b><span class="todo-new-task">+ New task</span></div><div class="search-task">Search tasks</div><div class="task-status"><span>Pending <b>2</b></span><span>Completed <b>1</b></span></div><div class="todo-row done"><i></i><span>Study Django models</span><b>Done</b></div><div class="todo-row"><i></i><span>Build search feature</span><b>Pending</b></div><div class="todo-row"><i></i><span>Review application</span><b>Pending</b></div></div>
+            </div>
+            <div class="project-copy">
+              <p class="project-number">03</p>
+              <h3>Django TODO Application</h3>
+              <p>A task management application with user authentication and the ability to create, view, update, delete and search tasks. Includes completion status and pending/completed task counts.</p>
+              <ul class="tag-list"><li>Python</li><li>Django</li><li>SQLite</li><li>HTML</li><li>CSS</li></ul>
+              <div class="project-links">
+                <button class="details-button" type="button" data-project="todo">View Details</button>
+                <a href="https://github.com/Ashwith2326/todolist_django" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-row project-row-reverse reveal" data-project="taskbubby">
+            <div class="project-image mockup taskbubby-preview" role="img" aria-label="Conceptual TaskBubby interface with task cards, completion states and a progress indicator">
+              <span class="mockup-label">Concept artwork · React task UI</span>
+              <div class="task-window"><div class="task-window-header"><b>TaskBubby</b><span class="task-add">+ Add task</span></div><div class="progress-line"><span><i></i></span><b>2 of 3 complete</b></div><div class="bubby-card done"><i></i><span><b>Prepare portfolio</b><small>Complete</small></span></div><div class="bubby-card"><i></i><span><b>Review project code</b><small>In progress</small></span></div><div class="bubby-card"><i></i><span><b>Add responsive styles</b><small>To do</small></span></div></div>
+            </div>
+            <div class="project-copy">
+              <p class="project-number">04</p>
+              <h3>TaskBubby</h3>
+              <p>A React-based task management application that allows users to add, update, delete and manage tasks. Browser LocalStorage preserves tasks between sessions.</p>
+              <ul class="tag-list"><li>React</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>LocalStorage</li></ul>
+              <div class="project-links">
+                <button class="details-button" type="button" data-project="taskbubby">View Details</button>
+                <a href="https://github.com/Ashwith2326/TaskBubby" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-row reveal" data-project="forest-fire">
+            <div class="project-image forest-preview" role="img" aria-label="Conceptual forest fire weather index workflow illustration with environmental inputs and a model stage">
+              <span class="mockup-label">Concept artwork · environmental data</span>
+              <div class="forest-scene" aria-hidden="true">
+                <div class="weather-panel"><b>Environmental data</b><span><i></i> Temperature</span><span><i></i> Humidity</span><span><i></i> Wind</span></div>
+                <div class="forest-mark"><b>FWI</b><small>Prediction interface</small></div>
+                <div class="model-flow"><span>Weather</span><i>→</i><span>Model</span><i>→</i><span>FWI</span></div>
+              </div>
+            </div>
+            <div class="project-copy">
+              <p class="project-number">05</p>
+              <h3>Forest Fire FWI Prediction</h3>
+              <p>An environmental-data machine learning project centered on Fire Weather Index prediction. Dataset, implementation and model results have not been verified, so no prediction values or metrics are shown.</p>
+              <ul class="tag-list"><li>Machine Learning</li><li>Details Pending</li></ul>
+              <div class="project-links">
+                <button class="details-button" type="button" data-project="forest-fire">View Details</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section education-section" id="education">
+      <div class="container">
+        <header class="section-intro reveal">
+          <p class="kicker">05 / Education</p>
+          <h2>Education</h2>
+        </header>
+        <article class="education-card reveal">
+          <p class="education-date">2024 — 2028</p>
+          <div>
+            <h3>B.Tech – Computer Science and Engineering</h3>
+            <p>Artificial Intelligence and Machine Learning</p>
+            <p>Nalla Malla Reddy Engineering College</p>
+            <p class="cgpa">CGPA <strong>7.66/10</strong></p>
+          </div>
+        </article>
+        <div class="certifications">
+          <h3 class="cert-heading reveal">Certifications &amp; Activities</h3>
+          <div class="cert-grid">
+            <article class="cert-card reveal"><span>01</span><div><h4>Java Programming for Beginners</h4><p>Simplilearn SkillUp</p><p>October 2026</p></div></article>
+            <article class="cert-card reveal"><span>02</span><div><h4>EUREKA Ideathon 2026</h4><p>Nalla Malla Reddy Engineering College</p><p>Certificate of Participation · August 2026</p></div></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <header class="section-intro reveal">
+          <p class="kicker">06 / Contact</p>
+          <h2>Have a project or opportunity in mind?</h2>
+        </header>
+        <div class="contact-grid">
+          <p class="contact-lead reveal">I am interested in connecting with developers, learning from new opportunities and collaborating on software development and machine learning projects. Feel free to reach out.</p>
+          <div class="contact-links reveal">
+            <a href="mailto:keerthiashwith@gmail.com"><span>Email</span><strong>keerthiashwith@gmail.com</strong></a>
+            <a href="https://github.com/Ashwith2326" target="_blank" rel="noopener noreferrer"><span>GitHub</span><strong>Ashwith2326 ↗</strong></a>
+            <a href="https://www.linkedin.com/in/ashwith-keerthi-012081368/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><strong>Ashwith Keerthi ↗</strong></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#home">AK<span>.</span></a>
+      <p>Designed and built by Ashwith Keerthi · © 2026</p>
+      <div class="footer-links">
+        <a href="mailto:keerthiashwith@gmail.com">Email</a>
+        <a href="https://github.com/Ashwith2326" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/ashwith-keerthi-012081368/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
+
+  <dialog class="project-modal" id="project-modal" aria-labelledby="modal-title">
+    <div class="modal-header">
+      <p id="modal-project-number"></p>
+      <button class="modal-close" type="button" aria-label="Close project details">×</button>
+    </div>
+    <div class="modal-preview" id="modal-preview"></div>
+    <div class="modal-content">
+      <h2 id="modal-title"></h2>
+      <p id="modal-description"></p>
+      <ul class="tag-list" id="modal-tags"></ul>
+      <div class="modal-links" id="modal-links"></div>
+    </div>
+  </dialog>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
